@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Projektanfrage Website</title>
+  <meta name="description" content="Kleiner Fragebogen für Ihre Website-Anfrage: Ziele, Seiten, Funktionen, Inhalte, Zeit und Budget.">
+  <meta name="theme-color" content="#F7F5FA">
+  <link rel="preload" href="schrift/schibsted-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="stil.css">
+  <script src="config.js"></script>
+  <script src="fragen.js"></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="sprung" href="#inhalt">Zum Fragebogen springen</a>
+
+  <header class="kopf">
+    <div class="kopf__innen">
+      <a class="marke" id="marke" href="./">
+        <span class="marke__name" id="marke-name"></span>
+        <span class="marke__zusatz" id="marke-zusatz"></span>
+      </a>
+      <span class="kopf__titel">Projektanfrage</span>
+    </div>
+    <nav class="pfad" aria-label="Abschnitte des Fragebogens">
+      <ol class="pfad__liste" id="pfad"></ol>
+    </nav>
+  </header>
+
+  <main id="inhalt" class="haupt" tabindex="-1">
+    <form id="bogen" class="bogen" novalidate>
+      <div id="schritt" class="schritt-halter" aria-live="polite"></div>
+      <div class="steuerung" id="steuerung">
+        <button type="button" class="knopf knopf--leise" id="zurueck">Zurück</button>
+        <button type="submit" class="knopf knopf--haupt" id="weiter">Weiter</button>
+      </div>
+    </form>
+    <noscript>
+      <p class="noscript">Dieser Fragebogen braucht JavaScript. Bitte aktivieren Sie es oder schreiben Sie mir einfach eine E-Mail.</p>
+    </noscript>
+  </main>
+
+  <footer class="fuss">
+    <div class="fuss__innen">
+      <button type="button" class="fuss__link" id="neu">Von vorn beginnen</button>
+      <span class="fuss__links" id="fuss-links"></span>
+    </div>
+  </footer>
+</body>
+</html>
